@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>EEE Circuit Calculator</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="box1">
+                <div class="name">Circuit Calculator</div>
+                <div class="line">Can solve a circuit step by step</div>
+            </div>
+        </div>
+        <div class="main">
+            <div class="select">
+                <div class="selection">
+                    <div class="text">Omega</div><input type="number" id="omega" placeholder="(Rad/sec)"><button
+                        id="ok1">Set</button>
+                </div>
+                <div class="selection">
+                    <div class="text">Capasitence</div><input type="number" id="capasitence"
+                        placeholder="(Neno Farad)"><button id="ok2">Set</button>
+                </div>
+                <div class="selection">
+                    <div class="text">Inductence</div><input type="number" id="inductence"
+                        placeholder="(Neno Henry)"><button id="ok3">Set</button>
+                </div>
+                <div class="selection">
+                    <div class="text">Resistence</div><input type="number" id="resistence" placeholder="(Ohm)"><button
+                        id="ok5">Set</button>
+                </div>
+                <div class="selection">
+                    <div class="text">Reactence</div><input type="number" id="reactence" placeholder="(Ohm)"><button
+                        id="ok6">Set</button>
+                </div>
+                <div class="selection">
+                    <div class="text">Voltage</div><input type="number" id="voltage"
+                        placeholder="(Real Volt)">&nbsp<input type="number" id="voltagetheta"
+                        placeholder="(Angle Volt)"><button id="ok4">Set</button>
+                </div>
+                <div class="selection0">
+                    <div class="text0">Current</div>
+                    <div id="current"></div>
+                </div>
+            </div>
+            <div class="calculation">
+                <div class="part1">
+                    <button id="mode">
+                        <input type="checkbox" id="checking">
+                        <label id="check" for="checking"></label>
+                    </button>
+                    <div class="swap"><span id="series">Series</span><span id="parallal">Parallel</span>
+                    </div>
+                </div>
+                <div class="part2">
+                    <div class="selection">
+                        <div class="text1">Value of Resistence</div><input type="number" id="res"
+                            placeholder="(Ohm)"><button id="ok7">Set</button>
+                    </div>
+                    <div class="selection">
+                        <div class="text1">Value of Reactence</div><input type="number" id="reac"
+                            placeholder="(Ohm)"><button id="ok8">Set</button>
+                    </div>
+                    <div class="selection0">
+                        <div class="text0">Recent Ans</div>
+                        <div id="ans"></div>
+                    </div>
+                    <div class="selection0">
+                        <div class="text2">Equvalent Impedence</div>
+                        <div id="answer"></div>
+                    </div>
+                    <div class="selection0"><button id="calculate">Calculate Now</button></div>
+                    <div class="selection1"><button id="remove">Remove</button><button id="reset">reset</button><button
+                            id="clear">Clear history</button></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+        </div>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+
+</html>
